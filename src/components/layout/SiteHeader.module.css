@@ -1,0 +1,19 @@
+.header { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; border-bottom: 1px dashed var(--line); }
+.wordmark { display: inline-flex; align-items: center; gap: 9px; color: var(--ink); text-decoration: none; font-family: var(--font-display); font-size: 13px; font-weight: 700; letter-spacing: -.02em; }
+.mark { display: grid; width: 27px; height: 27px; place-items: center; border: 1.5px solid var(--accent); border-radius: 47% 53% 44% 56%; color: var(--accent); font-family: var(--font-display); font-size: 13px; transform: rotate(-8deg); }
+.nav { display: flex; align-items: center; gap: clamp(15px, 2.4vw, 27px); }
+.nav a { color: var(--muted); font-size: 11px; text-decoration: none; transition: color 150ms ease; }
+.nav a:hover { color: var(--accent); }
+.logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo img {
+  object-fit: contain;
+  width: 36px;
+  height: 36px;
+}
+@media (max-width: 560px) { .header { min-height: 68px; align-items: flex-start; flex-direction: column; justify-content: center; gap: 10px; padding: 12px 0; } .nav { width: 100%; justify-content: space-between; gap: 10px; } .nav a { font-size: 11px; } }
+@media (prefers-reduced-motion: reduce) { .nav a { transition: none; } }

@@ -1,0 +1,4 @@
+.empty { padding: 28px 0 34px; border-top: 1px solid var(--line); }
+.emptyIndex { color: var(--muted); font-family: var(--font-mono); font-size: 10px; letter-spacing: .05em; }
+.empty p { margin: 15px 0 5px; font-size: 17px; letter-spacing: -.025em; }
+.emptyNote { color: var(--muted); font-size: 12px; }

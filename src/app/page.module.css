@@ -1,0 +1,104 @@
+.shell { position: relative; width: min(100% - 56px, 930px); margin: 0 auto; }
+.hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) 310px; align-items: center; gap: 45px; min-height: 440px; padding: 76px 0 86px; }
+.heroCopy { position: relative; z-index: 1; animation: page-arrive .65s ease both; }
+.eyebrow { margin: 0 0 15px; color: var(--accent); font-family: var(--font-display); font-size: 15px; font-weight: 700; }
+.hero h1 { margin: 0; font-family: var(--font-display); font-size: clamp(48px, 8vw, 76px); line-height: 1.08; letter-spacing: -.02em; font-weight: 700; }
+.period { color: var(--accent); }
+.lead { max-width: 600px; margin: 22px 0 0; font-size: clamp(16px, 2vw, 19px); line-height: 1.75; letter-spacing: -.025em; }
+.secondaryIntro { max-width: 530px; margin: 11px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.socialLinks { display: flex; flex-wrap: wrap; gap: 21px; margin-top: 25px; }
+.socialLinks a, .sectionHeading > a { font-size: 14px; font-weight: 600; text-decoration: none; }
+.socialLinks a:hover, .sectionHeading > a:hover, .moreProjects a:hover { color: var(--accent); }
+.socialLinks span, .sectionHeading span { color: var(--accent); }
+.heroPortrait { position: relative; width: 100%; max-width: 310px; margin: 0; transform: rotate(2deg); animation: portrait-in .85s .12s cubic-bezier(.2,.75,.25,1) both; }
+.heroPortrait::before { position: absolute; z-index: -1; inset: 12px -9px -8px 10px; border: 1.5px solid var(--ink); border-radius: 48% 46% 43% 45% / 43% 42% 48% 46%; transform: rotate(-4deg); content: ""; }
+.heroPortrait img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+.portraitTape { position: absolute; z-index: 1; top: -8px; left: 39%; width: 78px; height: 20px; background: rgba(211, 202, 166, .56); transform: rotate(-7deg); }
+.drawingNote { display: block; margin: 4px 0 0; text-align: right; color: var(--muted); font-family: var(--font-display); font-size: 12px; transform: rotate(-7deg); }
+.tape { position: absolute; width: 88px; height: 23px; left: 43%; bottom: 24px; background: rgba(211, 202, 166, .42); transform: rotate(-4deg); }
+.section { position: relative; padding: 42px 0 48px; border-top: 1px dashed var(--line); scroll-margin-top: 24px; }
+.sectionHeading { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 22px; }
+.sectionHeading h2, .contact h2 { margin: 0; font-family: var(--font-display); font-size: clamp(24px, 3vw, 31px); font-weight: 700; letter-spacing: -.015em; }
+.marginNote { color: #92948a; font-family: var(--font-display); font-size: 14px; font-style: italic; transform: rotate(-3deg); }
+.prose { max-width: 710px; }
+.prose p, .sectionIntro { margin: 0 0 13px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.sectionIntro { margin: -7px 0 18px; }
+.experienceList { border-top: 1px solid var(--line); }
+.experienceItem { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 28px; padding: 21px 0 23px; border-bottom: 1px solid var(--line); }
+.date { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+.experienceItem h3 { margin: 0 0 8px; font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -.025em; }
+.experienceItem h3 span { color: var(--muted); font-family: var(--font-sans); font-size: 12px; font-weight: 400; }
+.experienceText { max-width: 650px; margin: 0 0 8px; color: var(--muted); font-size: 14px; line-height: 1.65; }
+.experienceText:last-child { margin-bottom: 0; }
+.moreProjects { margin: 18px 0 0; color: var(--muted); font-size: 13px; }
+.moreProjects a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; }
+.skillsList { border-top: 1px solid var(--line); }
+.skillRow { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 28px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.skillRow h3 { margin: 0; font-family: var(--font-display); font-size: 15px; font-weight: 700; }
+.skillRow p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
+.contact { display: flex; align-items: end; justify-content: space-between; gap: 30px; padding-bottom: 70px; }
+.contact .eyebrow { margin-bottom: 9px; }
+.contact p:not(.eyebrow) { max-width: 490px; margin-block: 10px 0 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.emailLink { color: var(--accent); font-family: var(--font-display); font-size: 15px; font-weight: 700; text-decoration: none; white-space: nowrap;}
+.emailLink:hover { text-decoration: underline; text-underline-offset: 4px; }
+.backLink { display: inline-block; margin-bottom: 29px; color: var(--muted); font-size: 12px; text-decoration: none; }
+.backLink:hover { color: var(--accent); }
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.contactCopy {
+  flex: 1;
+  max-width: 600px;
+}
+
+.contactIllustration {
+  flex: 0 0 260px;
+  width: 260px;
+  margin: 0;
+  transform: rotate(3deg);
+}
+
+.contactIllustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+@keyframes page-arrive { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes portrait-in { from { opacity: 0; transform: translate(12px, 12px) rotate(5deg) scale(.97); } to { opacity: 1; transform: translate(0, 0) rotate(2deg) scale(1); } }
+@media (max-width: 680px) {
+  .shell { width: min(100% - 36px, 930px); }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    min-height: auto;
+    padding: 0 0 63px;
+  }
+
+  .heroPortrait {
+    justify-self: center;
+    width: min(100%, 310px);
+    margin: 30px auto;
+    order: -1;
+  }
+  .experienceItem, .skillRow { grid-template-columns: 1fr; gap: 8px; }
+  .contact { align-items: start; flex-direction: column; }
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .contactIllustration {
+    width: 180px;
+    flex-basis: auto;
+    align-self: center;
+    margin-top: 0.5rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .heroCopy, .heroPortrait { animation: none; }
+}
